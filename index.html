@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Doc Marwa ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 35px 15px;
+  font-family: Tahoma, Arial, sans-serif;
+  color: white;
+  text-align: center;
+  background: linear-gradient(145deg, #210014, #851747, #e94d83);
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 520px;
+  margin: auto;
+  padding: 25px 18px;
+  border-radius: 28px;
+  background: #ffffff17;
+  border: 1px solid #ffffff45;
+  box-shadow: 0 10px 40px #0005;
+  position: relative;
+  z-index: 2;
+}
+
+.top-heart {
+  font-size: 55px;
+  animation: beat 1s infinite;
+}
+
+h1 {
+  font-size: 29px;
+  line-height: 1.7;
+  color: #ffe1ed;
+}
+
+.photo {
+  width: 85%;
+  max-width: 340px;
+  height: 380px;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 25px;
+  border: 5px solid #ffe1ed;
+  box-shadow: 0 0 25px #ff9fc5;
+  margin: 15px auto;
+}
+
+.message {
+  font-size: 19px;
+  line-height: 2.2;
+  margin-top: 22px;
+  color: #fff5f9;
+}
+
+button {
+  border: none;
+  background: #fff;
+  color: #a51e57;
+  font-size: 19px;
+  font-weight: bold;
+  padding: 15px 25px;
+  border-radius: 30px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+#surprise {
+  font-size: 22px;
+  line-height: 1.8;
+  color: #ffe1ed;
+}
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  animation: float 9s linear infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="top-heart">❤️🥹❤️</div>
+
+  <h1>إلى أجمل مروة في الدنيا 🌎</h1>
+
+  <img
+    class="photo"
+    src="IMG_1165.jpeg"
+    alt="Marwa ❤️"
+  >
+
+  <div class="message">
+
+    أغلي واشطر دكتوره فالدنيا دي كلها 👩‍⚕️🌚
+    <br>
+
+    بحبكككك يا اجمل حاجة فحياتي كلها كلهاا😍🤍
+    <br>
+
+    واسف اني زعلتك حقك عليا ينور عيني والله ❤️🫂
+    <br>
+
+    يارب اشوفك ناجحة ودكتوره قد الدنيا دي كلهاا😘🌎
+    <br>
+
+    وتحني عليا وتكتبي صيدليههههه🥹
+    <br>
+
+    انتي بنوتي وهتفضلي بنوتي لاخر العمر ❤️❤️🌚
+    <br>
+
+    Loveee youuu my doccc👩🏻‍⚕️♥️♥️♥️♥️♥️♥️🫂
+
+  </div>
+
+  <button onclick="document.getElementById('surprise').innerHTML =
+  'بحبك يا دكتورتي، وأحلى مستقبل لينا سوا ❤️🥹🫂'">
+    دوسي هنا يا دكتورتي 💌
+  </button>
+
+  <div id="surprise"></div>
+
+  <div class="top-heart">❤️❤️❤️</div>
+
+</div>
+
+<script>
+const hearts = ["❤️","💗","💕","💖","🫂","🌸"];
+
+for (let i = 0; i < 30; i++) {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerHTML = hearts[Math.floor(Math.random()*hearts.length)];
+  h.style.left = Math.random()*100 + "vw";
+  h.style.animationDuration = (5+Math.random()*9) + "s";
+  h.style.animationDelay = Math.random()*8 + "s";
+  h.style.fontSize = (18+Math.random()*20) + "px";
+  document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
